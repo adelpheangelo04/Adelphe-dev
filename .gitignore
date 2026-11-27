@@ -1,0 +1,15 @@
+node_modules
+dist
+.vercel
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+venv/
+__pycache__/
+
+# Local tooling and files from the previous project
+.claude/
+docs/
+telegram-bot/
