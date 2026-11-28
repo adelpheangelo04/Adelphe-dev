@@ -6,12 +6,12 @@ export const profile = {
     role: ['Ingénieur des travaux informatiques', 'IT Engineer'],
     headline: ['Développeur Full Stack & DevOps', 'Full Stack & DevOps Developer'],
     speciality: [
-        "Spécialisé dans l'intégration d'API de paiement mobile et bancaire · Fintech",
-        'Specialised in mobile and bank payment API integration · Fintech',
+        "ERP sur mesure, e-commerce, applications web et mobile, intégrations d'API : de l'idée au déploiement.",
+        'Custom ERP, e-commerce, web and mobile applications, API integrations: from idea to deployment.',
     ],
     tagline: [
-        'Je construis des solutions de paiement sûres et fiables pour connecter les entreprises à leurs clients.',
-        'I build safe, reliable payment solutions that connect businesses to their customers.',
+        'Je conçois et déploie des logiciels sur mesure, sûrs et fiables, qui font tourner votre activité.',
+        'I design and ship custom software, safe and reliable, that keeps your business running.',
     ],
     location: ['Yaoundé, Cameroun', 'Yaoundé, Cameroon'],
     experienceYears: 4,
@@ -25,51 +25,112 @@ export const profile = {
 
 export const services = [
     {
-        icon: 'CreditCard',
-        title: ['Paiement mobile & bancaire', 'Mobile & bank payments'],
+        title: ['ERP & logiciels sur mesure', 'Custom ERP & business software'],
         text: [
-            "Intégration d'API : initiation du paiement, webhooks, suivi et réconciliation des transactions.",
-            'API integration: payment initiation, webhooks, transaction tracking and reconciliation.',
+            'Gestion des stocks, des clients, des accès et du reporting : un outil taillé pour votre façon de travailler, web ou desktop.',
+            'Inventory, customers, access control and reporting: a tool shaped around the way you work, on web or desktop.',
         ],
         tags: [
-            ['Mobile money', 'Webhooks', 'Transactions'],
-            ['Mobile money', 'Webhooks', 'Transactions'],
+            ['Gestion', 'Rôles & accès', 'Reporting', 'Desktop'],
+            ['Management', 'Roles & access', 'Reporting', 'Desktop'],
         ],
     },
     {
-        icon: 'Layers',
+        title: ['E-commerce & réservation en ligne', 'E-commerce & online booking'],
+        text: [
+            'Boutiques, catalogues, commandes, réservations et notifications automatiques : de quoi vendre et prendre des rendez-vous sans intermédiaire.',
+            'Shops, catalogues, orders, bookings and automatic notifications: everything to sell and take appointments directly.',
+        ],
+        tags: [
+            ['Boutique', 'Catalogue', 'Réservation', 'E-mails'],
+            ['Shop', 'Catalogue', 'Booking', 'Emails'],
+        ],
+    },
+    {
         title: ['Applications web & mobile', 'Web & mobile applications'],
         text: [
             'Conception de bout en bout : du modèle de données à l’interface, sur web et mobile.',
             'End-to-end design: from the data model to the interface, on web and mobile.',
         ],
         tags: [
-            ['React', 'Flutter', 'API'],
-            ['React', 'Flutter', 'API'],
+            ['React', 'Flutter', 'API', 'Responsive'],
+            ['React', 'Flutter', 'API', 'Responsive'],
         ],
     },
     {
-        icon: 'Container',
-        title: ['DevOps', 'DevOps'],
+        title: ['API, intégrations & paiements', 'APIs, integrations & payments'],
         text: [
-            'Conteneurisation, pipelines CI/CD et déploiement sur serveurs Linux.',
-            'Containerisation, CI/CD pipelines and deployment on Linux servers.',
+            'Connecter vos outils entre eux et à des services tiers : paiement mobile et bancaire, notifications, synchronisation de données.',
+            'Connect your tools to each other and to third-party services: mobile and bank payments, notifications, data synchronisation.',
         ],
         tags: [
-            ['Docker', 'CI/CD', 'Linux'],
-            ['Docker', 'CI/CD', 'Linux'],
+            ['REST', 'Webhooks', 'Paiement', 'Synchronisation'],
+            ['REST', 'Webhooks', 'Payments', 'Synchronisation'],
         ],
     },
     {
-        icon: 'ShieldCheck',
-        title: ['Sécurité des flux financiers', 'Financial flow security'],
+        title: ['Automatisation & données', 'Automation & data'],
         text: [
-            'Une sensibilité sécurité appliquée à chaque flux qui touche à l’argent.',
-            'A security mindset applied to every flow that touches money.',
+            'Scripts, tableaux de bord et indicateurs automatiques à la place des tâches manuelles : du temps gagné, moins d’erreurs.',
+            'Scripts, dashboards and automatic indicators in place of manual tasks: time saved, fewer errors.',
         ],
         tags: [
-            ['Sécurité', 'Fintech'],
-            ['Security', 'Fintech'],
+            ['Python', 'Scripts', 'Indicateurs', 'Rapports'],
+            ['Python', 'Scripts', 'Indicators', 'Reports'],
+        ],
+    },
+    {
+        title: ['DevOps & sécurité', 'DevOps & security'],
+        text: [
+            'Conteneurisation, pipelines CI/CD, déploiement sur serveurs Linux, et une exigence de sécurité appliquée à chaque projet.',
+            'Containerisation, CI/CD pipelines, deployment on Linux servers, and a security mindset applied to every project.',
+        ],
+        tags: [
+            ['Docker', 'CI/CD', 'Linux', 'OWASP'],
+            ['Docker', 'CI/CD', 'Linux', 'OWASP'],
+        ],
+    },
+];
+
+// The full menu, offered as a picker above the contact form. Groups are [fr, en].
+export const offers = [
+    {
+        group: ['Logiciels de gestion', 'Business software'],
+        items: [
+            ['ERP sur mesure', 'Custom ERP'],
+            ['Gestion de stock & inventaire', 'Stock & inventory management'],
+            ['CRM & suivi clients', 'CRM & customer tracking'],
+            ['Gestion des accès & rôles', 'Access & role management'],
+            ['Application desktop', 'Desktop application'],
+        ],
+    },
+    {
+        group: ['Vente & présence en ligne', 'Selling & online presence'],
+        items: [
+            ['Boutique e-commerce', 'E-commerce shop'],
+            ['Réservation en ligne', 'Online booking'],
+            ['Site vitrine / portfolio', 'Showcase site / portfolio'],
+            ['Application web (SaaS)', 'Web application (SaaS)'],
+            ['Application mobile', 'Mobile application'],
+        ],
+    },
+    {
+        group: ['Intégrations & données', 'Integrations & data'],
+        items: [
+            ["Intégration d'API", 'API integration'],
+            ['Paiement mobile & bancaire', 'Mobile & bank payments'],
+            ['Automatisation & scripts', 'Automation & scripts'],
+            ['Tableaux de bord & reporting', 'Dashboards & reporting'],
+            ['Migration de données', 'Data migration'],
+        ],
+    },
+    {
+        group: ['Infrastructure & suivi', 'Infrastructure & support'],
+        items: [
+            ['Déploiement & DevOps', 'Deployment & DevOps'],
+            ['Audit & sécurisation', 'Security audit & hardening'],
+            ['Maintenance & évolution', 'Maintenance & evolution'],
+            ['Formation & mentorat', 'Training & mentoring'],
         ],
     },
 ];
@@ -86,7 +147,8 @@ export const stack = [
 export const interests = [
     ['Cybersécurité', 'Cybersecurity'],
     ['Intelligence artificielle', 'Artificial intelligence'],
-    ['Fintech & inclusion financière', 'Fintech & financial inclusion'],
+    ['Logiciels de gestion', 'Business software'],
+    ['E-commerce', 'E-commerce'],
     ['Mobile money', 'Mobile money'],
     ['Architecture microservices', 'Microservices architecture'],
     ['Automatisation DevOps', 'DevOps automation'],
@@ -106,32 +168,6 @@ export const availability = [
 // Real work, described without client names.
 export const projects = [
     {
-        title: ['HR-Pay', 'HR-Pay'],
-        kind: ['Fintech', 'Fintech'],
-        metric: ['24 pays', '24 countries'],
-        text: [
-            "Passerelle de paiement couvrant 24 pays d'Afrique : intégration des paiements mobile et bancaires de plusieurs fournisseurs d'API. Full-stack, sécurité, monitoring et maintenance en production.",
-            'Payment gateway covering 24 African countries: integration of mobile and bank payments from several API providers. Full-stack, security, monitoring and production maintenance.',
-        ],
-        tags: [
-            ['Mobile money', 'Banques', 'Multi-fournisseurs', 'Production'],
-            ['Mobile money', 'Banks', 'Multi-provider', 'Production'],
-        ],
-    },
-    {
-        title: ['Application de paiement mobile', 'Mobile payment application'],
-        kind: ['Fintech', 'Fintech'],
-        metric: ['PCI-DSS', 'PCI-DSS'],
-        text: [
-            "Développement full-stack et maintenance, au Cameroun et en Afrique. Cartes Visa et mobile money, chiffrement, authentification et contrôle d'accès, dans le respect des standards PCI-DSS. Architecture pensée pour la croissance multi-pays.",
-            'Full-stack development and maintenance, in Cameroon and across Africa. Visa cards and mobile money, encryption, authentication and access control, in line with PCI-DSS standards. Architecture designed for multi-country growth.',
-        ],
-        tags: [
-            ['Visa', 'Mobile money', 'Chiffrement', 'Scalabilité'],
-            ['Visa', 'Mobile money', 'Encryption', 'Scalability'],
-        ],
-    },
-    {
         title: ["Automatisation d'un parc industriel", 'Industrial fleet automation'],
         kind: ['Industrie', 'Industry'],
         metric: ['milliers de machines', 'thousands of machines'],
@@ -146,7 +182,7 @@ export const projects = [
     },
     {
         title: ["Gestion de mutuelle d'entreprise", 'Company mutual society management'],
-        kind: ['Web', 'Web'],
+        kind: ['ERP · Web', 'ERP · Web'],
         metric: ['', ''],
         text: [
             'Application web de gestion et de suivi : interface, architecture backend, suivi et gestion des accès utilisateurs.',
@@ -159,7 +195,7 @@ export const projects = [
     },
     {
         title: ['Gestion de biens immobiliers', 'Real estate management'],
-        kind: ['Desktop', 'Desktop'],
+        kind: ['ERP · Desktop', 'ERP · Desktop'],
         metric: ['', ''],
         text: [
             'Application desktop : interface et architecture backend, avec inventaire, suivi et reporting.',
@@ -172,7 +208,7 @@ export const projects = [
     },
     {
         title: ['Réservation pour salon de coiffure', 'Hair salon booking'],
-        kind: ['Web', 'Web'],
+        kind: ['E-commerce · Web', 'E-commerce · Web'],
         metric: ['', ''],
         text: [
             'Site responsive en Flask et CSS : catalogue des coiffures, réservation en ligne et notifications par e-mail de confirmation de rendez-vous.',
@@ -183,25 +219,56 @@ export const projects = [
             ['Flask', 'CSS', 'Email'],
         ],
     },
+    {
+        title: ['HR-Pay', 'HR-Pay'],
+        kind: ['Paiement', 'Payments'],
+        metric: ['24 pays', '24 countries'],
+        text: [
+            "Passerelle de paiement couvrant 24 pays d'Afrique : intégration des paiements mobile et bancaires de plusieurs fournisseurs d'API. Full-stack, sécurité, monitoring et maintenance en production.",
+            'Payment gateway covering 24 African countries: integration of mobile and bank payments from several API providers. Full-stack, security, monitoring and production maintenance.',
+        ],
+        tags: [
+            ['Mobile money', 'Banques', 'Multi-fournisseurs', 'Production'],
+            ['Mobile money', 'Banks', 'Multi-provider', 'Production'],
+        ],
+    },
+    {
+        title: ['Application de paiement mobile', 'Mobile payment application'],
+        kind: ['Mobile', 'Mobile'],
+        metric: ['PCI-DSS', 'PCI-DSS'],
+        text: [
+            "Développement full-stack et maintenance, au Cameroun et en Afrique. Cartes Visa et mobile money, chiffrement, authentification et contrôle d'accès, dans le respect des standards PCI-DSS. Architecture pensée pour la croissance multi-pays.",
+            'Full-stack development and maintenance, in Cameroon and across Africa. Visa cards and mobile money, encryption, authentication and access control, in line with PCI-DSS standards. Architecture designed for multi-country growth.',
+        ],
+        tags: [
+            ['Visa', 'Mobile money', 'Chiffrement', 'Scalabilité'],
+            ['Visa', 'Mobile money', 'Encryption', 'Scalability'],
+        ],
+    },
 ];
 
-export const education = [
+// Qualifications and know-how, listed by kind (no dates).
+export const acquis = [
     {
-        period: ['2026 — en cours', '2026 — present'],
+        kind: ['Diplôme', 'Degree'],
         title: ['Master 1 ICT, option SIGL', 'Master 1 ICT, SIGL option'],
-        text: ['Systèmes informatiques et génie logiciel', 'Computer systems and software engineering'],
+        text: ['Systèmes informatiques et génie logiciel (en cours)', 'Computer systems and software engineering (in progress)'],
     },
     {
-        period: ['2023 — 2026', '2023 — 2026'],
-        title: ['Licence', "Bachelor's degree"],
-        text: ['Génie logiciel, puis systèmes et réseaux informatique', 'Software engineering, then computer systems and networks'],
+        kind: ['Licence', "Bachelor's"],
+        title: ['Génie logiciel', 'Software engineering'],
+        text: ['Systèmes et réseaux informatiques', 'Computer systems and networks'],
     },
     {
-        period: ['2021 — 2023', '2021 — 2023'],
-        title: ['Licence 1 et 2', "Bachelor's, years 1 and 2"],
-        text: ['Physique', 'Physics'],
+        kind: ['Terrain', 'Hands-on'],
+        title: ['4 ans en production', '4 years in production'],
+        text: ['Applications web, mobile et desktop, API, DevOps', 'Web, mobile and desktop applications, APIs, DevOps'],
     },
-    { period: ['2021', '2021'], title: ['Baccalauréat C', 'Baccalauréat C'], text: ['', ''] },
+    {
+        kind: ['Pratiques', 'Practices'],
+        title: ['Sécurité & qualité', 'Security & quality'],
+        text: ['OWASP, JWT, OAuth2, TLS, PCI-DSS', 'OWASP, JWT, OAuth2, TLS, PCI-DSS'],
+    },
 ];
 
 export const languages = [

@@ -11,7 +11,8 @@ export const SECTIONS = [
     ['stack', '05', ['Stack', 'Stack']],
     ['terminal', '06', ['Terminal', 'Terminal']],
     ['code', '07', ['Code', 'Code']],
-    ['contact', '08', ['Contact', 'Contact']],
+    ['services', '08', ['Services', 'Services']],
+    ['contact', '09', ['Contact', 'Contact']],
 ];
 
 export default function Nav() {

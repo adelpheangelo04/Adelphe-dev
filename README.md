@@ -10,7 +10,7 @@ npm run build    # dist/
 
 ## Modifier le contenu
 
-Tout le texte est dans `src/data/profile.js` (infos, services, stack, centres d'intérêt, disponibilités).
+Tout le texte est dans `src/data/profile.js` (infos, services, catalogue d'offres, acquis, stack, centres d'intérêt, disponibilités).
 
 ## Design
 
@@ -18,7 +18,9 @@ Direction éditoriale : papier chaud, typographie serif (Instrument Serif), acce
 
 Interactions liées au scroll : nom géant en parallaxe, bandeau dont la vitesse suit le scroll, reçu qui s'imprime pendant la lecture du profil, expertise en défilement horizontal, rangées de stack qui dérivent, rail de sections.
 
-Autres : simulateur de paiement (succès, refus, timeout, webhook en double / idempotence, sans vraie transaction), terminal interactif (`help`, `whoami`, `stack`, `coffee`, `sudo hire-me`…), palette `Ctrl/⌘ + K`, dépôts GitHub chargés en direct (utilisateur `adelpheangelo04`).
+Section **Services** : catalogue complet des offres (ERP, e-commerce, web, mobile, API, automatisation, DevOps…) à cocher ; la sélection pré-remplit le formulaire de contact.
+
+Autres : simulateur d'intégration d'API de paiement (succès, refus, timeout, webhook en double / idempotence, sans vraie transaction), terminal interactif (`help`, `whoami`, `stack`, `coffee`, `sudo hire-me`…), palette `Ctrl/⌘ + K`, dépôts GitHub chargés en direct (utilisateur `adelpheangelo04`).
 
 ## Langues
 

@@ -121,8 +121,8 @@ export default function Hero() {
             <div className="-mx-5 border-y border-ink bg-ink py-4 text-paper md:-mx-8 lg:-ml-28 lg:-mr-8">
                 <ScrollMarquee>
                     {t(
-                        ['Paiement mobile', 'Webhooks', 'Idempotence', 'API bancaires', 'DevOps', 'Fintech', 'Full Stack'],
-                        ['Mobile payments', 'Webhooks', 'Idempotency', 'Banking APIs', 'DevOps', 'Fintech', 'Full Stack'],
+                        ['ERP sur mesure', 'E-commerce', 'Applications web', 'Mobile', 'API & paiements', 'Automatisation', 'DevOps'],
+                        ['Custom ERP', 'E-commerce', 'Web applications', 'Mobile', 'APIs & payments', 'Automation', 'DevOps'],
                     ).map((t) => (
                         <span key={t} className="flex items-center font-display text-3xl italic md:text-5xl">
                             {t}

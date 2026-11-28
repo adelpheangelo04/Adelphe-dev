@@ -45,11 +45,11 @@ export default function Expertise() {
         <section id="expertise">
             <div className="px-5 pt-24 md:px-8 md:pt-32 lg:pl-28">
                 <SectionHead n="02" label="Expertise">
-                    <Rise>{t("Des flux d'argent", 'Money flows')}</Rise>
+                    <Rise>{t('Des logiciels', 'Software')}</Rise>
                     <Rise delay={0.1}>
-                        <span className="italic text-accent">{t('fiables', 'you can trust')}</span>{t(", de l'API", ', from the API')}
+                        <span className="italic text-accent">{t('sur mesure', 'built to fit')}</span>{t(", de l'idée", ', from idea')}
                     </Rise>
-                    <Rise delay={0.2}>{t("à l'interface.", 'to the interface.')}</Rise>
+                    <Rise delay={0.2}>{t('au déploiement.', 'to deployment.')}</Rise>
                 </SectionHead>
             </div>
 

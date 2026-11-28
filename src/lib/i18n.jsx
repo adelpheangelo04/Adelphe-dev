@@ -2,14 +2,14 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useS
 
 const META = {
     fr: {
-        title: 'Adelphe Angelo — Développeur Full Stack & DevOps · Fintech',
+        title: 'Adelphe Angelo — Développeur Full Stack & DevOps · Logiciels sur mesure',
         description:
-            "Adelphe Angelo, ingénieur des travaux informatiques à Yaoundé. Développeur Full Stack & DevOps spécialisé dans l'intégration d'API de paiement mobile et bancaire.",
+            "Adelphe Angelo, ingénieur des travaux informatiques à Yaoundé. Développeur Full Stack & DevOps : ERP sur mesure, e-commerce, applications web et mobile, intégrations d'API.",
     },
     en: {
-        title: 'Adelphe Angelo — Full Stack & DevOps Developer · Fintech',
+        title: 'Adelphe Angelo — Full Stack & DevOps Developer · Custom Software',
         description:
-            'Adelphe Angelo, IT engineer in Yaoundé. Full Stack & DevOps developer specialised in mobile and bank payment API integration.',
+            'Adelphe Angelo, IT engineer in Yaoundé. Full Stack & DevOps developer: custom ERP, e-commerce, web and mobile applications, API integrations.',
     },
 };
 

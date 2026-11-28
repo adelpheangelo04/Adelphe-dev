@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { availability, education, interests, languages, profile } from '../data/profile';
+import { acquis, availability, interests, languages, profile } from '../data/profile';
 import { Fade, GithubIcon, LinkedinIcon, Rise } from './ui';
 import { ScrollMarquee } from './fx';
 import { useLang } from '../lib/i18n';
@@ -13,6 +13,13 @@ function ContactForm() {
     const [form, setForm] = useState({ name: '', email: '', message: '', website: '' });
     const [state, setState] = useState('idle'); // idle | sending | sent | error
     const set = (k) => (e) => setForm((f) => ({ ...f, [k]: e.target.value }));
+
+    // the services picker pre-fills the message
+    useEffect(() => {
+        const onBrief = (e) => setForm((f) => ({ ...f, message: e.detail || f.message }));
+        window.addEventListener('brief:set', onBrief);
+        return () => window.removeEventListener('brief:set', onBrief);
+    }, []);
 
     const submit = async (e) => {
         e.preventDefault();
@@ -68,7 +75,7 @@ function ContactForm() {
             </div>
             <label className="block">
                 <span className={label}>{t('Votre projet', 'Your project')}</span>
-                <textarea required rows={3} value={form.message} onChange={set('message')} className={`${field} resize-none`} placeholder={t('Une intégration de paiement, une application, une mission…', 'A payment integration, an application, an assignment…')} />
+                <textarea required rows={3} value={form.message} onChange={set('message')} className={`${field} resize-none`} placeholder={t('Un ERP, une boutique en ligne, une application, une mission…', 'An ERP, an online shop, an application, an assignment…')} />
             </label>
             {/* honeypot, hidden from humans */}
             <input tabIndex={-1} autoComplete="off" value={form.website} onChange={set('website')} className="absolute -left-[9999px] h-0 w-0 opacity-0" aria-hidden="true" />
@@ -127,11 +134,11 @@ export default function Contact() {
 
                 <div className="mt-24 grid gap-16 md:grid-cols-2">
                     <Fade>
-                        <p className="mb-6 font-mono text-[11px] uppercase tracking-[0.22em] text-muted">{t('Formation', 'Education')}</p>
+                        <p className="mb-6 font-mono text-[11px] uppercase tracking-[0.22em] text-muted">{t('Acquis', 'Credentials & skills')}</p>
                         <ul className="border-t border-ink">
-                            {education.map((e, i) => (
-                                <li key={i} className="grid gap-1 border-b border-ink/20 py-4 sm:grid-cols-[150px_1fr] sm:gap-5">
-                                    <span className="font-mono text-[11px] uppercase tracking-wider text-accent">{t(e.period)}</span>
+                            {acquis.map((e, i) => (
+                                <li key={i} className="grid gap-1 border-b border-ink/20 py-4 sm:grid-cols-[110px_1fr] sm:gap-5">
+                                    <span className="font-mono text-[11px] uppercase tracking-wider text-accent">{t(e.kind)}</span>
                                     <span>
                                         <span className="font-display text-2xl tracking-tight md:text-3xl">{t(e.title)}</span>
                                         {t(e.text) && <span className="block text-sm text-muted">{t(e.text)}</span>}
@@ -156,14 +163,14 @@ export default function Contact() {
 
             <section id="contact" className="relative bg-ink px-5 pb-10 pt-24 text-paper md:px-8 md:pt-32 lg:pl-28">
                 <p className="mb-8 flex items-center gap-4 font-mono text-[11px] uppercase tracking-[0.22em] opacity-60">
-                    <span className="text-accent">(08)</span>
+                    <span className="text-accent">(09)</span>
                     <span className="h-px flex-1 bg-paper/30" />
                     {t('Contact', 'Contact')}
                 </p>
                 <h2 className="font-display text-[clamp(4rem,15vw,15rem)] leading-[0.86] tracking-[-0.04em]">
-                    <Rise>{t('Un paiement', 'A payment')}</Rise>
+                    <Rise>{t('Un projet', 'A project')}</Rise>
                     <Rise delay={0.1}>
-                        {t('à', 'to')} <span className="italic text-accent">{t('intégrer', 'integrate')}</span>
+                        {t('à', 'to')} <span className="italic text-accent">{t('lancer', 'launch')}</span>
                         {t(' ?', '?')}
                     </Rise>
                 </h2>

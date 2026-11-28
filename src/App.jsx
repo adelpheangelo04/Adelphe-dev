@@ -8,6 +8,7 @@ import Playground from './components/Playground';
 import Stack from './components/Stack';
 import Terminal from './components/Terminal';
 import Code from './components/Code';
+import Services from './components/Services';
 import Contact from './components/Contact';
 import CommandPalette from './components/CommandPalette';
 import { useLang } from './lib/i18n';
@@ -31,6 +32,7 @@ export default function App() {
                 <Stack />
                 <Terminal />
                 <Code />
+                <Services />
                 <Contact />
             </main>
         </>

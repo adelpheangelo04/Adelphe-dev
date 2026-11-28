@@ -186,12 +186,12 @@ export default function Playground() {
     return (
         <section id="demo" className="px-5 py-24 md:px-8 md:py-32 lg:pl-28">
             <SectionHead n="04" label={t('Démo', 'Demo')}>
-                <Rise>{t('Mon métier,', 'My craft,')}</Rise>
+                <Rise>{t('Une intégration', 'An integration')}</Rise>
                 <Rise delay={0.1}>
                     {t('en', 'for')} <span className="italic text-accent">{t('vrai', 'real')}</span>.
                 </Rise>
             </SectionHead>
-            <Fade className="-mt-8 mb-12 max-w-xl text-lg text-muted">{t('Lancez un paiement fictif, choisissez ce qui doit mal tourner, et regardez comment une intégration solide le gère.', 'Run a fictional payment, choose what should go wrong, and watch how a solid integration handles it.')}</Fade>
+            <Fade className="-mt-8 mb-12 max-w-xl text-lg text-muted">{t("Exemple d'API tierce : lancez un paiement fictif, choisissez ce qui doit mal tourner, et regardez comment une intégration solide le gère.", 'Third-party API example: run a fictional payment, choose what should go wrong, and watch how a solid integration handles it.')}</Fade>
 
             <Fade className="grid grid-cols-1 gap-px border border-ink bg-ink lg:grid-cols-[380px_minmax(0,1fr)]">
                 <div className="bg-paper p-6 md:p-8">

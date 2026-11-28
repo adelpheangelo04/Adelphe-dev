@@ -4,8 +4,8 @@ import { profile } from '../data/profile';
 import { useLang } from '../lib/i18n';
 
 const MANIFESTO = [
-    "Applications web sécurisées et performantes pour la fintech et l'industrie, du cadrage au déploiement : initiation du paiement, webhooks, suivi des transactions.",
-    'Secure, high-performing web applications for fintech and industry, from scoping to deployment: payment initiation, webhooks, transaction tracking.',
+    "ERP sur mesure, boutiques en ligne, applications web et mobile, intégrations d'API, automatisation : du cadrage au déploiement.",
+    'Custom ERP, online shops, web and mobile applications, API integrations, automation: from scoping to deployment.',
 ];
 
 const LINE_COUNT = 8;
@@ -28,9 +28,9 @@ export default function Profil() {
         [t('Nom', 'Name'), profile.name],
         [t('Titre', 'Title'), t(profile.role)],
         [t('Rôle', 'Role'), 'Full Stack & DevOps'],
-        [t('Focus', 'Focus'), t('Paiement mobile & bancaire', 'Mobile & bank payments')],
+        [t('Focus', 'Focus'), t('Logiciels sur mesure', 'Custom software')],
         [t('Base', 'Base'), t(profile.location)],
-        [t('Formation', 'Education'), t(profile.degree)],
+        [t('Diplôme', 'Degree'), t(profile.degree)],
         [t('Expérience', 'Experience'), t(profile.experienceLabel)],
         [t('Statut', 'Status'), t('Disponible', 'Available')],
     ];
